@@ -10,3 +10,5 @@ Build on Windows with .NET Framework 4 installed:
 
 The DCL decoder is an altered implementation based on Mark Adler's blast;
 its original license notice is included in Dcl.cs.
+
+More Info: https://mikemdm.de/2026/12/13/16-bit-installshield-3-setup-on-modern-windows-11/
